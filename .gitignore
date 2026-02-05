@@ -1,0 +1,5 @@
+# Entorno Virtual de Python
+venv/
+env/
+ENV/
+*.venv
